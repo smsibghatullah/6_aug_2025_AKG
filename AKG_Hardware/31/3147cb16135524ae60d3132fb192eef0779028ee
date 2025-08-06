@@ -1,0 +1,155 @@
+{
+  "id": "02148-002-0007",
+  "data": {
+    "name": "Order 02148-002-0007",
+    "amount_paid": 22.575000000000003,
+    "amount_total": 22.575,
+    "amount_tax": 1.075,
+    "amount_return": 0,
+    "lines": [
+      [
+        0,
+        0,
+        {
+          "qty": 2,
+          "price_unit": 5.9,
+          "price_subtotal": 11.8,
+          "price_subtotal_incl": 12.39,
+          "discount": 0,
+          "product_id": 1485,
+          "tax_ids": [
+            [
+              6,
+              false,
+              [
+                1
+              ]
+            ]
+          ],
+          "id": 15,
+          "pack_lot_ids": [],
+          "description": "",
+          "full_product_name": "ULTRACOLOR PLUS 111 ALU 5KG",
+          "price_extra": 0,
+          "price_manually_set": false,
+          "price_automatically_set": false,
+          "note": "",
+          "eWalletGiftCardProgramId": null,
+          "name": "Mabela Shop/4429"
+        }
+      ],
+      [
+        0,
+        0,
+        {
+          "qty": 1,
+          "price_unit": 9.7,
+          "price_subtotal": 9.700000000000001,
+          "price_subtotal_incl": 10.185,
+          "discount": 0,
+          "product_id": 23529,
+          "tax_ids": [
+            [
+              6,
+              false,
+              [
+                1
+              ]
+            ]
+          ],
+          "id": 16,
+          "pack_lot_ids": [],
+          "description": "",
+          "full_product_name": "Prolistel Channel Black Anodized Aluminium - PLTCHNEO 125",
+          "price_extra": 0,
+          "price_manually_set": false,
+          "price_automatically_set": false,
+          "note": "",
+          "eWalletGiftCardProgramId": null,
+          "name": "Mabela Shop/4430"
+        }
+      ]
+    ],
+    "statement_ids": [
+      [
+        0,
+        0,
+        {
+          "name": "2025-07-26 06:45:56",
+          "payment_method_id": 22,
+          "amount": 22.575000000000003,
+          "payment_status": "",
+          "ticket": "",
+          "card_type": "",
+          "cardholder_name": "",
+          "transaction_id": ""
+        }
+      ]
+    ],
+    "pos_session_id": 2148,
+    "pricelist_id": 1,
+    "partner_id": 21075,
+    "user_id": 13,
+    "uid": "02148-002-0007",
+    "sequence_number": 7,
+    "creation_date": "2025-07-26T06:45:56.738Z",
+    "fiscal_position_id": 2,
+    "server_id": false,
+    "to_invoice": true,
+    "to_ship": false,
+    "is_tipped": false,
+    "tip_amount": 0,
+    "access_token": "3a301f1c-36ea-411b-8472-3160b567da9c",
+    "disabledRewards": [],
+    "codeActivatedProgramRules": [],
+    "codeActivatedCoupons": [],
+    "couponPointChanges": {
+      "138": {
+        "points": 0,
+        "program_id": 1,
+        "coupon_id": 138
+      }
+    },
+    "customer_reference": null,
+    "employee_id": 24
+  },
+  "to_invoice": false,
+  "traceback": [
+    "Traceback (most recent call last):\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/point_of_sale/models/pos_order.py\", line 941, in create_from_ui\n    order_ids.append(self._process_order(order, draft, False))\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/point_of_sale/models/pos_order.py\", line 154, in _process_order\n    pos_order._generate_pos_order_invoice()\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/point_of_sale/models/pos_order.py\", line 865, in _generate_pos_order_invoice\n    new_move.sudo().with_company(order.company_id).with_context(skip_invoice_sync=True)._post()\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/stock_landed_costs/models/account_move.py\", line 50, in _post\n    posted = super()._post(soft)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account_asset/models/account_move.py\", line 113, in _post\n    posted = super()._post(soft)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/sale/models/account_move.py\", line 107, in _post\n    posted = super()._post(soft)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/purchase_stock/models/account_invoice.py\", line 167, in _post\n    posted = super(AccountMove, self.with_context(skip_cogs_reconciliation=True))._post(soft)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/l10n_sa/models/account_move.py\", line 51, in _post\n    res = super()._post(soft)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account_reports/models/account_move.py\", line 51, in _post\n    return super()._post(soft)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/stock_account/models/account_move.py\", line 51, in _post\n    posted = super()._post(soft)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account_invoice_extract/models/account_invoice.py\", line 464, in _post\n    posted = super()._post(soft)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account_fleet/models/account_move.py\", line 18, in _post\n    posted = super()._post(soft)  # We need the move name to be set, but we also need to know which move are posted for the first time.\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account_edi/models/account_move.py\", line 302, in _post\n    posted = super()._post(soft=soft)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account/models/account_move.py\", line 3584, in _post\n    to_post.write({\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/purchase/models/account_invoice.py\", line 148, in write\n    res = super(AccountMove, self).write(vals)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account/models/account_move.py\", line 2348, in write\n    res = super(AccountMove, self.with_context(\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/mail/models/mail_thread.py\", line 315, in write\n    result = super(MailThread, self).write(values)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/mail/models/mail_activity_mixin.py\", line 241, in write\n    return super(MailActivityMixin, self).write(vals)\n",
+    "  File \"/root/odoo16/odoo/odoo/models.py\", line 3798, in write\n    real_recs._validate_fields(vals, inverse_fields)\n",
+    "  File \"/root/odoo16/odoo/odoo/models.py\", line 1359, in _validate_fields\n    check(self)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account/models/account_move.py\", line 1712, in _check_unique_sequence_number\n    self.flush_model(['name', 'journal_id', 'move_type', 'state'])\n",
+    "  File \"/root/odoo16/odoo/odoo/models.py\", line 5620, in flush_model\n    self._recompute_model(fnames)\n",
+    "  File \"/root/odoo16/odoo/odoo/models.py\", line 6218, in _recompute_model\n    self._recompute_field(field)\n",
+    "  File \"/root/odoo16/odoo/odoo/models.py\", line 6246, in _recompute_field\n    field.recompute(records)\n",
+    "  File \"/root/odoo16/odoo/odoo/fields.py\", line 1370, in recompute\n    apply_except_missing(self.compute_value, recs)\n",
+    "  File \"/root/odoo16/odoo/odoo/fields.py\", line 1343, in apply_except_missing\n    func(records)\n",
+    "  File \"/root/odoo16/odoo/odoo/fields.py\", line 1392, in compute_value\n    records._compute_field_value(self)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/mail/models/mail_thread.py\", line 403, in _compute_field_value\n    return super()._compute_field_value(field)\n",
+    "  File \"/root/odoo16/odoo/odoo/models.py\", line 4232, in _compute_field_value\n    fields.determine(field.compute, self)\n",
+    "  File \"/root/odoo16/odoo/odoo/fields.py\", line 98, in determine\n    return needle(*args)\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account/models/account_move.py\", line 703, in _compute_name\n    move._set_next_sequence()\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account/models/sequence_mixin.py\", line 289, in _set_next_sequence\n    last_sequence = self._get_last_sequence()\n",
+    "  File \"/root/odoo16/odoo_16_AKG_enterprise/odoo/addons/account/models/sequence_mixin.py\", line 237, in _get_last_sequence\n    self.env.cr.execute(query, param)\n",
+    "  File \"/root/odoo16/odoo/odoo/sql_db.py\", line 321, in execute\n    res = self._obj.execute(query, params)\n",
+    "psycopg2.errors.SerializationFailure: could not serialize access due to concurrent update\n\n"
+  ]
+}
